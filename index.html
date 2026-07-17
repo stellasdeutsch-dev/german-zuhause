@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Zu Hause · Дом. Немецкая лексика. Гайд от Shyngys</title>
+<meta name="description" content="Немецкая лексика на тему Дом и квартира: комнаты и мебель с артиклями, Wechselpräpositionen, фразы для экзамена A1–B1, озвучка. Мобайл-фёрст.">
+<meta name="theme-color" content="#f2efe9">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2efe9; --paper2:#eae6dd; --card:#fbfaf6;
+  --ink:#151310; --muted:#6a655c; --faint:#b3ada1;
+  --line:rgba(21,19,16,.16); --line2:rgba(21,19,16,.28);
+  --accent:#b8791a; --accent-ink:#fff;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:16px}
+img,svg{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:600;letter-spacing:-.01em;line-height:1.02}
+p{margin:0}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+::selection{background:var(--accent);color:#fff}
+.progress{position:fixed;top:0;left:0;height:2px;background:var(--accent);z-index:300;width:0%}
+.nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:16px 18px;transition:background .3s,padding .3s}
+.nav.scrolled{background:rgba(242,239,233,.9);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line);padding:12px 18px}
+.nav .brand{display:flex;align-items:center;gap:9px;font-family:var(--serif);font-weight:600;font-size:16px}
+.nav .brand .mono{width:30px;height:30px;border:1.5px solid var(--ink);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:13px;color:var(--accent)}
+.nav .menu{display:none;gap:26px;list-style:none;margin:0;padding:0}
+.nav .menu a{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);transition:.2s}
+.nav .menu a:hover{color:var(--ink)}
+.nav .navcta{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;border:1.5px solid var(--ink);padding:9px 15px;border-radius:100px;transition:.2s;white-space:nowrap}
+.nav .navcta:hover{background:var(--ink);color:var(--paper)}
+@media(min-width:940px){.nav{padding:22px 44px}.nav.scrolled{padding:14px 44px}.nav .menu{display:flex}}
+.hero{padding:104px 18px 40px;max-width:1180px;margin:0 auto}
+.eyebrow{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:11px 0;margin-bottom:26px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);opacity:0;animation:fade .7s var(--ease) .1s forwards}
+.eyebrow .r{color:var(--accent)}
+.hero h1{font-size:clamp(60px,17vw,168px);font-weight:600;letter-spacing:-.035em;line-height:.9}
+.hero h1 .word{display:block;overflow:hidden}
+.hero h1 .word span{display:block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .word:nth-child(1) span{animation-delay:.15s}
+.hero h1 .art{font-style:italic;font-weight:500;color:var(--accent)}
+@keyframes rise{to{transform:translateY(0)}}
+@keyframes fade{to{opacity:1}}
+.intro{display:grid;grid-template-columns:1fr;gap:20px;margin-top:34px;opacity:0;animation:fade .8s var(--ease) .6s forwards}
+@media(min-width:760px){.intro{grid-template-columns:1.4fr 1fr;gap:44px;align-items:start}}
+.intro .lead{font-family:var(--serif);font-size:clamp(19px,2.6vw,26px);font-weight:500;line-height:1.32;letter-spacing:-.01em}
+.intro .lead b{color:var(--accent);font-weight:600}
+.intro .meta{font-size:13.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;line-height:1.7}
+.intro .meta .big{color:var(--accent);font-weight:700}
+.specimens{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:40px}
+@media(min-width:760px){.specimens{grid-template-columns:repeat(3,1fr);gap:18px}}
+.spec{border:1px solid var(--line);border-radius:4px;background:var(--card);padding:20px;position:relative;opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.spec.in{opacity:1;transform:none}
+.spec .n{font-size:12px;font-weight:600;color:var(--muted)}
+.spec .art{font-size:12px;font-style:italic;color:var(--accent);font-family:var(--serif);margin-top:14px}
+.spec .w{font-family:var(--serif);font-weight:600;font-size:clamp(24px,6vw,34px);letter-spacing:-.02em;line-height:1;margin-top:2px}
+.spec .ru{font-size:13px;color:var(--muted);margin-top:8px}
+.spec .play{position:absolute;bottom:16px;right:16px}
+.speak{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:.2s;color:var(--ink);background:transparent}
+.speak:active{transform:scale(.9)}
+.speak:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.speak.playing{background:var(--accent);color:#fff;border-color:var(--accent);animation:sp .6s infinite}
+.speak svg{width:14px;height:14px}
+@keyframes sp{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+section{padding:70px 18px;position:relative}
+@media(min-width:940px){section{padding:104px 24px}}
+.wrap{max-width:1180px;margin:0 auto}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:34px}
+.sec-head .t{font-size:clamp(28px,6vw,52px);font-weight:600;letter-spacing:-.03em}
+.sec-head .t .art{font-style:italic;color:var(--accent);font-weight:500}
+.sec-head .lbl{display:none;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);text-align:right}
+@media(min-width:720px){.sec-head .lbl{display:block;white-space:nowrap}}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.cat{border-top:1px solid var(--line)}
+.crow{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--line);transition:background .2s}
+.crow:hover{background:var(--card)}
+.crow .n{font-size:12px;color:var(--muted);font-weight:600;width:26px}
+.crow .main .w{font-family:var(--serif);font-weight:600;font-size:clamp(20px,4.6vw,27px);letter-spacing:-.01em;line-height:1.1}
+.crow .main .w .art{font-style:italic;color:var(--accent);font-weight:500}
+.crow .main .sub{font-size:13px;color:var(--muted);margin-top:3px}
+.crow .main .ex{font-size:13.5px;color:var(--ink);margin-top:6px;font-style:italic;opacity:.85}
+.crow .pl{font-size:12px;color:var(--faint);font-family:var(--serif);font-style:italic;margin-right:6px;white-space:nowrap}
+.crow .rt{display:flex;align-items:center;gap:10px}
+@media(max-width:560px){.crow .pl{display:none}}
+.floors{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+@media(min-width:720px){.floors{grid-template-columns:repeat(5,1fr);gap:14px}}
+.floor{position:relative;aspect-ratio:3/4;border-radius:4px;overflow:hidden;cursor:pointer;border:1px solid var(--line);background:var(--paper2);transition:transform .3s var(--ease)}
+.floor:active{transform:scale(.98)}
+.floor .bg{position:absolute;inset:0;background:linear-gradient(160deg,var(--accent),#6b4109);opacity:.14;transition:opacity .3s}
+.floor.on .bg{opacity:1}
+.floor .mono{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:900;font-size:clamp(30px,9vw,54px);color:var(--ink);letter-spacing:-.03em;transition:color .3s}
+.floor.on .mono{color:#fff}
+.floor .cap{position:absolute;left:10px;bottom:8px;right:10px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--ink);transition:color .3s}
+.floor.on .cap{color:#fff}
+.floor .num{position:absolute;top:8px;left:10px;font-size:10px;font-weight:600;color:var(--muted)}
+.floor.on .num{color:rgba(255,255,255,.8)}
+.floor-panel{margin-top:20px;border:1px solid var(--line);border-radius:6px;background:var(--card);padding:22px}
+.floor-panel .fh{font-family:var(--serif);font-size:22px;font-weight:600;margin-bottom:4px}
+.floor-panel .fh .art{font-style:italic;color:var(--accent)}
+.floor-panel .fd{font-size:13.5px;color:var(--muted);margin-bottom:16px}
+.wordgrid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:640px){.wordgrid{grid-template-columns:1fr 1fr}}
+.wg{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:4px;background:var(--paper)}
+.wg .txt{flex:1}
+.wg .w{font-family:var(--serif);font-weight:600;font-size:17px}
+.wg .w .art{font-style:italic;color:var(--accent);font-weight:500}
+.wg .ru{font-size:12.5px;color:var(--muted);margin-top:1px}
+.exam{background:var(--accent);color:#fff;border-radius:8px;margin:0 12px;padding:60px 22px}
+@media(min-width:940px){.exam{margin:0 20px;padding:96px 44px}}
+.exam .lbl{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;opacity:.85}
+.exam h2{font-size:clamp(30px,7vw,58px);font-weight:600;letter-spacing:-.03em;margin-top:12px;color:#fff}
+.exam h2 .art{font-style:italic;font-weight:500}
+.exam .esub{margin-top:16px;font-size:16px;max-width:560px;opacity:.92}
+.phrases{display:grid;grid-template-columns:1fr;gap:12px;margin-top:34px}
+@media(min-width:720px){.phrases{grid-template-columns:1fr 1fr}}
+.ph{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:6px;padding:18px 20px}
+.ph .de{font-family:var(--serif);font-weight:600;font-size:18px;display:flex;align-items:center;gap:10px}
+.ph .ru{font-size:13.5px;opacity:.85;margin-top:6px}
+.ph .speak{border-color:rgba(255,255,255,.5);color:#fff}
+.ph .speak:hover{background:#fff;color:var(--accent)}
+.ph .speak.playing{background:#fff;color:var(--accent);border-color:#fff}
+.exhib{border-top:1px solid var(--line)}
+.exrow{display:grid;grid-template-columns:1fr;gap:6px;padding:20px 4px;border-bottom:1px solid var(--line);transition:background .2s}
+@media(min-width:760px){.exrow{grid-template-columns:0.8fr 1.6fr auto;gap:20px;align-items:center}}
+.exrow:hover{background:var(--card)}
+.exrow .ctx{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.exrow .de{font-family:var(--serif);font-size:clamp(18px,4vw,24px);font-weight:500;letter-spacing:-.01em}
+.exrow .ru{font-size:13px;color:var(--muted)}
+.exrow .rt{display:flex;align-items:center;gap:12px}
+.cards{display:grid;grid-template-columns:1fr;gap:16px;margin-top:8px}
+@media(min-width:720px){.cards{grid-template-columns:repeat(3,1fr);gap:20px}}
+.acard{border:1px solid var(--line);border-radius:6px;background:var(--card);padding:22px;transition:transform .3s var(--ease),box-shadow .3s}
+@media(min-width:940px){.acard:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(21,19,16,.1)}}
+.acard .tag{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}
+.acard h3{font-family:var(--serif);font-size:22px;font-weight:600;margin-top:10px;letter-spacing:-.01em}
+.acard .d{font-size:14px;color:var(--muted);margin-top:10px;line-height:1.55}
+.acard .ex{font-size:13.5px;font-style:italic;margin-top:12px;display:flex;align-items:center;gap:9px}
+.quiz{border:1px solid var(--line);border-radius:8px;background:var(--card);padding:26px;margin-top:8px}
+@media(min-width:940px){.quiz{padding:38px}}
+.quiz .q{font-family:var(--serif);font-weight:600;font-size:clamp(21px,5vw,30px);letter-spacing:-.01em;margin-bottom:8px}
+.quiz .q .art{font-style:italic;color:var(--accent)}
+.quiz .qsub{color:var(--muted);font-size:14px;margin-bottom:20px}
+.quiz .opts{display:flex;flex-direction:column;gap:10px}
+.opt{padding:15px 18px;border-radius:5px;border:1px solid var(--line2);background:var(--paper);font-size:16px;font-weight:500;text-align:left;transition:.2s;font-family:var(--serif)}
+.opt:active{transform:scale(.99)}
+.opt.correct{background:#e6f0ea;border-color:#4c8a3e;color:#155c3d}
+.opt.wrong{background:#f5ebda;border-color:var(--accent);color:#8a5910}
+.opt .fb{display:block;font-family:var(--sans);font-weight:400;font-size:13px;margin-top:6px;opacity:0;max-height:0;overflow:hidden;transition:.3s}
+.opt.correct .fb,.opt.wrong .fb{opacity:1;max-height:90px}
+.quiz .counter{margin-top:18px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:center}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;font-family:var(--serif);font-weight:600;font-size:clamp(17px,4.4vw,22px);letter-spacing:-.01em}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary .pl{color:var(--accent);font-size:24px;font-weight:300;transition:transform .3s var(--ease);flex-shrink:0}
+.faq-item[open] summary .pl{transform:rotate(45deg)}
+.faq-item .answer{padding:0 0 22px;color:var(--muted);font-size:15px;max-width:760px;line-height:1.65}
+.faq-item .answer i{color:var(--ink);font-style:italic}
+.footer{border-top:1px solid var(--line);margin-top:30px;padding:60px 18px 50px}
+.footer .wrap{display:flex;flex-direction:column;gap:32px}
+@media(min-width:760px){.footer .wrap{flex-direction:row;justify-content:space-between}}
+.footer .big{font-family:var(--serif);font-size:clamp(30px,7vw,60px);font-weight:600;letter-spacing:-.03em;line-height:1}
+.footer .big .art{font-style:italic;color:var(--accent)}
+.footer .cols{display:flex;gap:44px;flex-wrap:wrap}
+.footer .col h5{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 14px;font-weight:700}
+.footer .col a{display:block;font-size:15px;margin-bottom:10px;font-family:var(--serif);transition:.2s}
+.footer .col a:hover{color:var(--accent)}
+.footer .base{max-width:1180px;margin:44px auto 0;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav">
+  <div class="brand"><span class="mono">ZU</span> Zu Hause</div>
+  <ul class="menu">
+    <li><a href="#catalog">Каталог</a></li>
+    <li><a href="#floors">Комнаты</a></li>
+    <li><a href="#exam">Экзамен</a></li>
+    <li><a href="#dialog">Диалоги</a></li>
+  </ul>
+  <a href="#quiz" class="navcta">Квиз</a>
+</nav>
+
+<header class="hero">
+  <div class="eyebrow"><span>Немецкая лексика · Тема 05</span><span class="r">A1 – B1 · Wortschatz</span></div>
+  <h1><span class="word"><span>Zu <span class="art">Hause</span></span></span></h1>
+  <div class="intro">
+    <p class="lead">Дом это тема поиска квартиры и описания жилья. <b>Собрал комнаты и мебель с артиклями</b>, чтобы ты описал свою квартиру и понял объявление о съёме.</p>
+    <div class="meta">Коллекция включает<br><span class="big">32 слова</span> с озвучкой,<br>разбор <span class="big">wohnen vs leben</span><br>и предлоги места (Wo? Dativ).<br><br>© 2026 · Deutsch mit Shyngys</div>
+  </div>
+  <div class="specimens">
+    <div class="spec"><div class="n">01</div><div class="art">die</div><div class="w">Wohnung</div><div class="ru">квартира · die Wohnungen</div><div class="play"><button class="speak" data-say="die Wohnung"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div></div>
+    <div class="spec"><div class="n">02</div><div class="art">das</div><div class="w">Zimmer</div><div class="ru">комната · die Zimmer</div><div class="play"><button class="speak" data-say="das Zimmer"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div></div>
+    <div class="spec"><div class="n">03</div><div class="art">der</div><div class="w">Tisch</div><div class="ru">стол · die Tische</div><div class="play"><button class="speak" data-say="der Tisch"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div></div>
+  </div>
+</header>
+
+<section id="catalog">
+  <div class="wrap reveal">
+    <div class="sec-head"><div class="t">Основной <span class="art">каталог</span></div><div class="lbl">Слово · род · множественное · пример</div></div>
+    <div class="cat" id="catList"></div>
+  </div>
+</section>
+
+<section id="floors" style="background:var(--paper2)">
+  <div class="wrap reveal">
+    <div class="sec-head"><div class="t">Комнаты <span class="art">и вещи</span></div><div class="lbl">Выбери зону · слова появятся ниже</div></div>
+    <div class="floors" id="floorGrid"></div>
+    <div class="floor-panel" id="floorPanel"></div>
+  </div>
+</section>
+
+<section id="exam" style="padding-left:0;padding-right:0">
+  <div class="exam reveal">
+    <div class="lbl">Для устного экзамена · Wohnungssuche</div>
+    <h2>Redemittel, <span class="art">которые ждут</span></h2>
+    <p class="esub">Опиши своё жильё или спроси про квартиру по этой схеме: сколько комнат, какая аренда, что где стоит. Кубики ниже.</p>
+    <div class="phrases">
+      <div class="ph"><div class="de">Ich wohne in einer Wohnung.<button class="speak" data-say="Ich wohne in einer Wohnung im dritten Stock."><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div><div class="ru">Я живу в квартире. wohnen про место жительства.</div></div>
+      <div class="ph"><div class="de">Die Wohnung hat drei Zimmer.<button class="speak" data-say="Die Wohnung hat drei Zimmer."><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div><div class="ru">В квартире три комнаты. haben для состава.</div></div>
+      <div class="ph"><div class="de">Wie hoch ist die Miete?<button class="speak" data-say="Wie hoch ist die Miete?"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div><div class="ru">Сколько стоит аренда? Первый вопрос при съёме.</div></div>
+      <div class="ph"><div class="de">Ich suche eine Wohnung mit Balkon.<button class="speak" data-say="Ich suche eine Wohnung mit Balkon."><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div><div class="ru">Ищу квартиру с балконом. suchen плюс mit.</div></div>
+      <div class="ph"><div class="de">Die Wohnung ist hell und ruhig.<button class="speak" data-say="Die Wohnung ist hell und ruhig."><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div><div class="ru">Квартира светлая и тихая. Прилагательные для описания.</div></div>
+      <div class="ph"><div class="de">In der Küche steht ein Herd.<button class="speak" data-say="In der Küche steht ein Herd."><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div><div class="ru">На кухне стоит плита. Где что стоит: in plus Dativ.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="dialog">
+  <div class="wrap reveal">
+    <div class="sec-head"><div class="t">Живые <span class="art">ситуации</span></div><div class="lbl">Контекст · фраза · перевод</div></div>
+    <div class="exhib" id="exhibList"></div>
+  </div>
+</section>
+
+<section style="background:var(--paper2)">
+  <div class="wrap reveal">
+    <div class="sec-head"><div class="t">Полезно <span class="art">знать</span></div><div class="lbl">Коллокации и тонкости</div></div>
+    <div class="cards">
+      <div class="acard">
+        <div class="tag">Жить где vs жить вообще</div>
+        <h3>wohnen vs leben</h3>
+        <div class="d"><i>Wohnen</i> это «проживать» по адресу: <i>Ich wohne in Wien.</i> <i>Leben</i> это «жить, существовать» шире: <i>Ich lebe in Österreich.</i> Про квартиру всегда <i>wohnen</i>.</div>
+        <div class="ex"><span>Ich wohne im dritten Stock.</span><button class="speak" data-say="Ich wohne im dritten Stock."><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>
+      </div>
+      <div class="acard">
+        <div class="tag">Где что стоит</div>
+        <h3>Wo? plus Dativ</h3>
+        <div class="d">Отвечаешь на <i>Wo?</i> (где) с предлогами in, auf, an и дательным: <i>Das Bett steht im Schlafzimmer.</i> im это in dem. Мебель стоит, значит место, значит Dativ.</div>
+        <div class="ex"><span>Der Tisch steht in der Küche.</span><button class="speak" data-say="Der Tisch steht in der Küche."><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>
+      </div>
+      <div class="acard">
+        <div class="tag">Мебель</div>
+        <h3>die Möbel</h3>
+        <div class="d">Слово <i>die Möbel</i> в немецком всегда во множественном, это собирательное. Один предмет это <i>das Möbelstück</i>. Русское «мебель» переводится как Möbel во множественном.</div>
+        <div class="ex"><span>Die Möbel sind neu und modern.</span><button class="speak" data-say="Die Möbel sind neu und modern."><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quiz">
+  <div class="wrap reveal">
+    <div class="sec-head"><div class="t">Проверь <span class="art">себя</span></div><div class="lbl">Три вопроса · артикли и предлоги</div></div>
+    <div class="quiz" id="quizbox"></div>
+  </div>
+</section>
+
+<section style="background:var(--paper2)">
+  <div class="wrap reveal">
+    <div class="sec-head"><div class="t">Частые <span class="art">вопросы</span></div><div class="lbl">Тонкости темы</div></div>
+    <div style="margin-top:-8px">
+      <details class="faq-item" open>
+        <summary>wohnen или leben, что выбрать?<span class="pl">+</span></summary>
+        <div class="answer">Про конкретный адрес и квартиру всегда <i>wohnen</i>: <i>Ich wohne in der Bahnhofstraße.</i> Про страну и образ жизни чаще <i>leben</i>: <i>Ich lebe seit drei Jahren in Österreich.</i> На экзамене про жильё смело бери wohnen.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Почему «im Schlafzimmer», а не «in das»?<span class="pl">+</span></summary>
+        <div class="answer">Мебель стоит на месте, а не движется. На вопрос <i>Wo?</i> (где) идёт дательный: <i>in dem = im Schlafzimmer</i>. Если бы что-то двигалось туда (<i>Wohin?</i>), был бы винительный: <i>ins Schlafzimmer</i>. Стоит значит Dativ.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Wohnung или Haus, в чём разница?<span class="pl">+</span></summary>
+        <div class="answer"><i>Das Haus</i> это отдельный дом целиком. <i>Die Wohnung</i> это квартира внутри дома. В городе люди чаще <i>wohnen in einer Wohnung</i>. Не путай: <i>nach Hause</i> (домой) и <i>zu Hause</i> (дома) пишутся без артикля.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Как сказать «домой» и «дома»?<span class="pl">+</span></summary>
+        <div class="answer">Движение домой это <i>nach Hause</i>: <i>Ich gehe nach Hause.</i> Нахождение дома это <i>zu Hause</i>: <i>Ich bin zu Hause.</i> Два выражения без артикля, их часто путают. Wohin nach Hause, wo zu Hause.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <div class="big">Deutsch <span class="art">mit</span> Shyngys</div>
+      <div style="color:var(--muted);font-size:14px;margin-top:14px;max-width:280px">Немецкая лексика для быта и экзамена. Дизайн навеян сайтом The Met.</div>
+    </div>
+    <div class="cols">
+      <div class="col"><h5>Темы</h5><a href="../german-koerper/">Тело</a><a href="../german-geld/">Деньги</a><a href="../german-aussehen/">Внешность</a></div>
+      <div class="col"><h5>Ещё</h5><a href="../german-hobbys/">Хобби</a><a href="../german-zuhause/">Дом</a><a href="https://github.com/stellasdeutsch-dev" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+  </div>
+  <div class="base"><span>Zu Hause · Дом</span><span>Гайд от Shyngys · Web Speech API</span></div>
+</footer>
+
+<script>
+function speak(t,btn){if(!('speechSynthesis'in window)){return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';u.rate=.92;if(btn){btn.classList.add('playing');u.onend=()=>btn.classList.remove('playing');u.onerror=()=>btn.classList.remove('playing')}speechSynthesis.speak(u)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)speak(b.getAttribute('data-say'),b)});
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.1});
+document.querySelectorAll('.reveal,.spec').forEach(el=>io.observe(el));
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>{nav.classList.toggle('scrolled',scrollY>30);const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+
+const CAT=[
+  ['das','Haus','die Häuser','дом','Wir wohnen in einem Haus.'],
+  ['die','Wohnung','die Wohnungen','квартира','Ich suche eine kleine Wohnung.'],
+  ['das','Zimmer','die Zimmer','комната','Die Wohnung hat drei Zimmer.'],
+  ['die','Küche','die Küchen','кухня','Die Küche ist neu.'],
+  ['das','Wohnzimmer','die Wohnzimmer','гостиная','Im Wohnzimmer steht ein Sofa.'],
+  ['das','Schlafzimmer','die Schlafzimmer','спальня','Mein Schlafzimmer ist ruhig.'],
+  ['das','Bad','die Bäder','ванная','Das Bad hat eine Dusche.'],
+  ['der','Flur','die Flure','коридор','Der Flur ist ziemlich eng.'],
+  ['der','Balkon','die Balkone','балкон','Wir haben einen kleinen Balkon.'],
+  ['der','Garten','die Gärten','сад','Hinter dem Haus ist ein Garten.'],
+  ['die','Tür','die Türen','дверь','Mach bitte die Tür zu.'],
+  ['das','Fenster','die Fenster','окно','Das Fenster ist offen.'],
+  ['die','Wand','die Wände','стена','An der Wand hängt ein Bild.'],
+  ['der','Tisch','die Tische','стол','Der Tisch steht in der Mitte.'],
+  ['der','Stuhl','die Stühle','стул','Der Stuhl ist bequem.'],
+  ['das','Bett','die Betten','кровать','Das Bett ist sehr weich.'],
+  ['der','Schrank','die Schränke','шкаф','Der Schrank ist voll.'],
+  ['das','Sofa','die Sofas','диван','Wir haben ein großes Sofa.'],
+  ['der','Kühlschrank','die Kühlschränke','холодильник','Der Kühlschrank ist leer.'],
+  ['die','Miete','die Mieten','аренда','Die Miete ist nicht zu hoch.'],
+];
+const cl=document.getElementById('catList');
+CAT.forEach((r,i)=>{const [art,w,pl,ru,ex]=r;const d=document.createElement('div');d.className='crow';d.innerHTML=`<div class="n">${String(i+1).padStart(2,'0')}</div><div class="main"><div class="w"><span class="art">${art}</span> ${w}</div><div class="sub">${ru}</div><div class="ex">${ex}</div></div><div class="rt"><span class="pl">${pl}</span><button class="speak" data-say="${art} ${w}"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>`;cl.appendChild(d)});
+
+const FLOORS=[
+  {mono:'RÄ',cap:'Комнаты',de:'Die Räume',ru:'Из чего состоит квартира.',words:[['das','Wohnzimmer','гостиная'],['das','Schlafzimmer','спальня'],['die','Küche','кухня'],['das','Bad','ванная'],['der','Flur','коридор']]},
+  {mono:'MÖ',cap:'Мебель',de:'Die Möbel',ru:'Что стоит в комнатах.',words:[['der','Tisch','стол'],['der','Stuhl','стул'],['das','Bett','кровать'],['der','Schrank','шкаф'],['das','Sofa','диван']]},
+  {mono:'KÜ',cap:'Кухня',de:'Die Küche',ru:'Техника и утварь.',words:[['der','Herd','плита'],['der','Kühlschrank','холодильник'],['die','Spüle','мойка'],['der','Ofen','духовка']]},
+  {mono:'BA',cap:'Ванная',de:'Das Bad',ru:'Всё для гигиены.',words:[['die','Dusche','душ'],['die','Badewanne','ванна'],['das','Waschbecken','раковина'],['die','Toilette','туалет']]},
+  {mono:'AU',cap:'Снаружи',de:'Draußen',ru:'Вокруг жилья.',words:[['der','Balkon','балкон'],['der','Garten','сад'],['die','Garage','гараж'],['die','Terrasse','терраса']]},
+];
+const floorsEl=document.getElementById('floorGrid'),panel=document.getElementById('floorPanel');
+FLOORS.forEach((f,i)=>{const b=document.createElement('button');b.className='floor'+(i===0?' on':'');b.innerHTML=`<div class="bg"></div><div class="num">0${i+1}</div><div class="mono">${f.mono}</div><div class="cap">${f.cap}</div>`;b.onclick=()=>{floorsEl.querySelectorAll('.floor').forEach(x=>x.classList.remove('on'));b.classList.add('on');drawFloor(i)};floorsEl.appendChild(b)});
+function drawFloor(i){const f=FLOORS[i];panel.innerHTML=`<div class="fh"><span class="art">${f.de}</span> · ${f.cap}</div><div class="fd">${f.ru}</div><div class="wordgrid">${f.words.map(w=>`<div class="wg"><div class="txt"><div class="w"><span class="art">${w[0]}</span> ${w[1]}</div><div class="ru">${w[2]}</div></div><button class="speak" data-say="${w[0]} ${w[1]}"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>`).join('')}</div>`}
+drawFloor(0);
+
+const EX=[
+  ['Поиск жилья','Ich suche eine Zwei-Zimmer-Wohnung.','Ищу двухкомнатную квартиру.'],
+  ['Описание','Die Wohnung ist 60 Quadratmeter groß.','Квартира площадью 60 квадратов.'],
+  ['Аренда','Wie hoch ist die Miete pro Monat?','Какова аренда в месяц?'],
+  ['Расположение','Das Bad ist neben dem Schlafzimmer.','Ванная рядом со спальней.'],
+  ['Мебель','Im Wohnzimmer steht ein großes Sofa.','В гостиной стоит большой диван.'],
+  ['Соседи','Meine Nachbarn sind sehr nett.','Мои соседи очень приятные.'],
+];
+const exl=document.getElementById('exhibList');
+EX.forEach(r=>{const d=document.createElement('div');d.className='exrow';d.innerHTML=`<div class="ctx">${r[0]}</div><div class="de">${r[1]}</div><div class="rt"><span class="ru">${r[2]}</span><button class="speak" data-say="${r[1]}"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>`;exl.appendChild(d)});
+
+const QS=[
+  {q:'Ich ___ in Wien.',sub:'Жить по адресу.',opts:[
+    {t:'wohne',ok:true,fb:'Верно. Про место жительства wohnen.'},
+    {t:'lebe',ok:false,fb:'leben шире, а про адрес и город лучше wohnen.'},
+    {t:'bin',ok:false,fb:'Нужен глагол wohnen.'}]},
+  {q:'Das Sofa steht ___ Wohnzimmer.',sub:'Где стоит? Место, Dativ.',opts:[
+    {t:'im',ok:true,fb:'Да. im = in dem, дательный для места.'},
+    {t:'ins',ok:false,fb:'ins для движения (Wohin?), а тут стоит.'},
+    {t:'in das',ok:false,fb:'Это винительный для движения, нужен Dativ.'}]},
+  {q:'___ Küche ist neu.',sub:'Кухня, женский род.',opts:[
+    {t:'Die',ok:true,fb:'Точно. die Küche, женский род.'},
+    {t:'Der',ok:false,fb:'der это мужской, Küche женского рода.'},
+    {t:'Das',ok:false,fb:'das это средний, Küche женского рода.'}]},
+];
+let qi=0,score=0;const qbox=document.getElementById('quizbox');
+function render(){const it=QS[qi];qbox.innerHTML=`<div class="q">${it.q}</div><div class="qsub">${it.sub}</div><div class="opts"></div><div class="counter">Вопрос ${qi+1} из ${QS.length} · очков ${score}</div>`;const box=qbox.querySelector('.opts');it.opts.forEach(o=>{const b=document.createElement('button');b.className='opt';b.innerHTML=`${o.t}<span class="fb">${o.fb}</span>`;b.onclick=()=>{if(box.dataset.done)return;box.dataset.done=1;b.classList.add(o.ok?'correct':'wrong');if(o.ok)score++;else{const c=[...box.children].find(x=>x.textContent.startsWith(it.opts.find(z=>z.ok).t));c&&c.classList.add('correct')}setTimeout(()=>{qi++;if(qi<QS.length)render();else finish()},1700)};box.appendChild(b)})}
+function finish(){qbox.innerHTML=`<div class="q">Готово. ${score} из ${QS.length}.</div><div class="qsub">${score===QS.length?'Про дом расскажешь без запинки. Sehr gut!':'Норм старт. Пройди каталог ещё раз и возвращайся.'}</div><div class="opts"><button class="opt" onclick="qi=0;score=0;render()">Пройти заново</button></div>`}
+render();
+</script>
+</body>
+</html>
